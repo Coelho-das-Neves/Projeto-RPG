@@ -47,4 +47,14 @@ public class PlayersMainScript : MonoBehaviour
         line.startColor = Color.clear;
         line.endColor = Color.clear;
     }
+
+    void OnMouseOver()
+    {
+        if (gameObject.CompareTag("Enemy"))
+        {
+            Debug.Log(gameObject.name + " is being hovered over");
+            // Alterar a cor da linha para vermelha
+            // Aplicar este codigo no script do inimigo, para que a linha fique vermelha quando o mouse estiver sobre o inimigo
+        }
+    }
 }
